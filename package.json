@@ -1,7 +1,7 @@
 {
-  "name": "chrome-extension-boilerplate-react",
-  "version": "5.0.4",
-  "description": "A chrome extension boilerplate built with React 18, Webpack 5, and Webpack Dev Server 4",
+  "name": "page-summary-chrome-extension",
+  "version": "1.0.0",
+  "description": "AI-powered webpage summarization using OpenAI GPT-3.5-turbo",
   "license": "MIT",
   "repository": {
     "type": "git",
